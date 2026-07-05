@@ -1,8 +1,5 @@
 # 🎓 SNAPCLASS - AI Powered Smart Classroom Attendance System
 
-<p align="center">
-  <img src="assets/logo.png" alt="SNAPCLASS Logo" width="180"/>
-</p>
 
 <p align="center">
 AI-Powered Smart Classroom Attendance System using Face Recognition, Voice Recognition, and QR Code Technology.
