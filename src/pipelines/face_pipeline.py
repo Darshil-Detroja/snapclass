@@ -1,9 +1,6 @@
 
 
-import dlib
 import numpy as np
-import face_recognition_models
-from sklearn.svm import SVC
 import streamlit as st
 
 from src.database.db import get_all_students
@@ -11,6 +8,9 @@ from src.database.db import get_all_students
 
 @st.cache_resource
 def load_dlib_models():
+    import dlib
+    import face_recognition_models
+
     detector = dlib.get_frontal_face_detector() 
 
 
@@ -56,7 +56,8 @@ def get_trained_model():
 
     if len(X) ==0:
         return 0
-    
+
+    from sklearn.svm import SVC
     clf = SVC(kernel='linear', probability=True, class_weight='balanced')
 
     try:

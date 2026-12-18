@@ -1,0 +1,11 @@
+.git/
+.gitignore
+.env
+.streamlit/
+.vscode/
+__pycache__/
+*.pyc
+venv/
+venv311/
+dist/
+SNAPCLASS landing/

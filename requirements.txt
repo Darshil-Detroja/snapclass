@@ -20,10 +20,6 @@ pillow
 
 
 
-librosa
-resemblyzer
-
-
-
+# VOICE RECOGNITION
 librosa
 resemblyzer

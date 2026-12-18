@@ -1,7 +1,5 @@
 import streamlit as st
 
-from src.pipelines.voice_pipeline import process_bulk_audio
-
 from src.database.config import supabase
 
 import pandas as pd
@@ -35,6 +33,8 @@ def voice_attendance_dialog(selected_subject_id):
                 st.error('No enrolled students have voice profiles registerd')
                 return
             
+            from src.pipelines.voice_pipeline import process_bulk_audio
+
             audio_bytes = audio_data.read()
 
             detected_scores = process_bulk_audio(audio_bytes, candidates_dict)
